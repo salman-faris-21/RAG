@@ -1,0 +1,4 @@
+python programming introduction
+  Python is a high-level, interpreted programming language known for its simplicity and readability.
+  key features include dynamic typing, automatic memory management, and a large standard library.
+  Python supports multiple programming paradigms, including procedural, object-oriented, and functional programming.
